@@ -13,7 +13,7 @@ gem "puma", ">= 5.0"
 gem 'dotenv-rails'       # Environment variables
 gem 'rack-cors'          # CORS for React frontend
 gem 'devise'
-gem 'devise-jwt', '~> 0.11.0'
+gem 'devise-jwt', '~> 0.13.0'
 gem 'jwt'
 gem 'ransack'
 gem 'cloudinary'
